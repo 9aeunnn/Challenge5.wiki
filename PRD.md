@@ -105,7 +105,7 @@ MVP에서는 앱 전체를 Pretendard 단일 폰트로 통일한다. 브랜드 �
 
 ### 4.2 Type Scale
 
-| Token | Size | Weight | Line Height | Usage |
+| Token | Size | Weight |  Usage |
 |---|---:|---:|---|
 | `text.display` | 30 | 700 Bold | 온보딩 핵심 문구 |
 | `text.title.lg` | 24 | 700 Bold | 주요 화면 타이틀, 추천 카드 제목 |
