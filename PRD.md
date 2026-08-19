@@ -36,9 +36,9 @@ Figma 화면은 전체적으로 라이트 UI를 기반으로 하고, 주요 액�
 
 | Token | Hex | Usage |
 |---|---:|---|
-| `brand.soft` | `#F8FBFC` | 앱 기본 배경 CTA  |
+| `brand.soft` | `#F8FBFC` | Primary Color, 선택 상태, 진행 버튼  |
 | `brand.surface` | `#222327` | 모바일 화면, 카드, 패널 |
-| `brand.butter` | `#FFF5D4` | Primary Color, 선택 상태, 진행 버튼 |
+| `brand.butter` | `#FFF5D4` | 앱 기본 배경 CTA |
 | `brand.blue` | `#B2E8FF` | 원형 배지, 보조 선택 상태 |
 | `brand.pink` | `#FFD1E0` | 추천/취향/커플 메시지 강조 카드 |
 | `brand.pink.deep` | `#4A2B38` |  pink계열 pressed/dark surface |
