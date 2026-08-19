@@ -106,16 +106,16 @@ MVP에서는 앱 전체를 Pretendard 단일 폰트로 통일한다. 브랜드 �
 ### 4.2 Type Scale
 
 | Token | Size | Weight | Line Height | Usage |
-|---|---:|---:|---:|---|
-| `text.display` | 30 | 700 Bold | 38 | 온보딩 핵심 문구 |
-| `text.title.lg` | 24 | 700 Bold | 32 | 주요 화면 타이틀, 추천 카드 제목 |
-| `text.title.md` | 20 | 700 Bold | 28 | 섹션 타이틀, 장소 상세 제목 |
-| `text.title.sm` | 18 | 600 SemiBold | 25 | 카드 제목, 리스트 섹션명 |
-| `text.body.lg` | 16 | 500 Medium | 24 | 주요 본문, 설정 항목 |
-| `text.body.md` | 14 | 500 Medium | 21 | 장소 메타, 설명 문구, 입력값 |
-| `text.body.sm` | 13 | 400 Regular | 19 | 보조 설명, 상태 문구 |
-| `text.caption` | 12 | 500 Medium | 17 | 태그, 배지, 날짜/시간 보조 정보 |
-| `text.micro` | 10 | 500 Medium | 14 | 하단 탭 라벨, 아주 작은 메타 정보 |
+|---|---:|---:|---|
+| `text.display` | 30 | 700 Bold | 온보딩 핵심 문구 |
+| `text.title.lg` | 24 | 700 Bold | 주요 화면 타이틀, 추천 카드 제목 |
+| `text.title.md` | 20 | 700 Bold | 섹션 타이틀, 장소 상세 제목 |
+| `text.title.sm` | 18 | 600 SemiBold | 카드 제목, 리스트 섹션명 |
+| `text.body.lg` | 16 | 500 Medium | 주요 본문, 설정 항목 |
+| `text.body.md` | 14 | 500 Medium | 장소 메타, 설명 문구, 입력값 |
+| `text.body.sm` | 13 | 400 Regular | 보조 설명, 상태 문구 |
+| `text.caption` | 12 | 500 Medium | 태그, 배지, 날짜/시간 보조 정보 |
+| `text.micro` | 10 | 500 Medium | 하단 탭 라벨, 아주 작은 메타 정보 |
 
 ### 4.3 Weight Rules
 
